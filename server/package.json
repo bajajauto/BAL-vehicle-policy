@@ -1,0 +1,25 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js",
+    "test": "node --check index.js && node --check routes/auth.js && node --check routes/letters.js && node --check routes/admin.js && node --check middleware/authMiddleware.js && node --check db/database.js && node --check services/pdfService.js && node --check services/sharepointService.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "lowdb": "^1.0.0",
+    "node-fetch": "^2.7.0",
+    "pdf-lib": "^1.17.1",
+    "sql.js": "^1.14.1"
+  }
+}
